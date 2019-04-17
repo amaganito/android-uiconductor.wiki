@@ -4,7 +4,11 @@
 
 [2. Warm up](Warm-up)
 
-[3. Basic Actions](Basic-Actions)
+[4. Basic Actions](Basic-Actions)
 
-[4. Advanced Actions](Advanced-Actions)
+[5. Advanced Actions](Advanced-Actions)
+
+[6. More Advanced Topics](More-Advanced-Topics)
+
+[7. Run Workflow In Command Line](Run-Workflow-In-Command-Line)
  
