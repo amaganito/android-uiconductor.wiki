@@ -29,7 +29,7 @@ logic. This logic will be used as a single compound in a main workflow using the
 Mobile Utilities app. After building this, we can add it to any main
 workflow/test case.
 
-![mobile_utilities_add](/java/com/google/wireless/qa/uicd/g3doc/images/mobile_utilities_add.png)
+![mobile_utilities_add](https://github.com/amaganito/android-uiconductor/blob/master/images/mobile_utilities_add.png)
 
 It is very important to use the correct stop type in this sequence. In this case
 We are using "Stop Current Compound if False". If using Stop Current Compound if
@@ -38,7 +38,7 @@ False/True it needs to be used as single compound to be used correctly.
 IMPORTANT: Stop Current Compound if False/True does not fail or pass the tests.
 They just skip the remaining actions of the current compound actions.
 
-![stop_current_compound](/java/com/google/wireless/qa/uicd/g3doc/images/stop_current_compound_false.png)
+![stop_current_compound](https://github.com/amaganito/android-uiconductor/blob/master/images/stop_current_compound_false.png)
 
 The following is a table of stop types.
 
@@ -60,9 +60,6 @@ The following is a table of stop types.
 The following is an illustration of the mobile utilities logic being called as a
 single compound by an actual workflow.
 
-![gmail_text_example](/java/com/google/wireless/qa/uicd/g3doc/images/mobile_utilities_check.png)
+![gmail_text_example](https://github.com/amaganito/android-uiconductor/blob/master/images/mobile_utilities_check.png)
 
-<!--*
-# Document freshness: For more information, see go/fresh-source.
-freshness: { owner: 'tccyp' reviewed: '2019-04-02' }
-*-->
+
