@@ -1,5 +1,3 @@
-# Advanced Actions
-
 ## Advanced Click Actions
 
 Advanced click option is used to be more precise about the correct option to
