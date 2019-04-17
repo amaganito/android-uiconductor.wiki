@@ -15,7 +15,7 @@ Front End, otherwise it won't get recorded.
         section)
 *   Close camera.
 
-
+![this](https://github.com/amaganito/android-uiconductor/blob/master/images/screenshotcamval1.png)
 In the above scenario, a regular validation action is performed to confirm the
 existence of the element "video" when camera was opened. To perform a validation
 hold the ctrl/cmd key and select the portion on the UI using the mouse and
@@ -33,11 +33,13 @@ To achieve first task, Scroll Screen Validation can be used which performs
 several Swipe actions until the element is found, You can perform scroll
 validation towards any desired direction.
 
+![this](https://github.com/amaganito/android-uiconductor/blob/master/images/scrollscreen12.png)
 
 For the second task, Conditional Click action is a right solution because
 conditional Click works in the following way. In the example it checks the
 button for wifi toggle if it is on, it turns it off.
 
+![](https://github.com/amaganito/android-uiconductor/blob/master/images/conditionalclick1.png)
 
 IMPORTANT: Conditional Click when played always produces the result as "PASS",
 so it can be used as an action in the work flow instead of using it to determine
