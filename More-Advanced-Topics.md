@@ -44,18 +44,10 @@ The following is a table of stop types.
 
 | Type                           | Description                                 |
 | ------------------------------ | ------------------------------------------- |
-| Fail Test If Validation False  | Stop and fail the test if the validation is |
-:                                : false.                                      :
-| Fail Test If Validation True   | Stop an fail the test if the validation is  |
-:                                : true.                                       :
-| Stop Current Compound if False | Break the current compound action if the    |
-:                                : validation is false but continue test       :
-:                                : sequence. Note\: This validation does not   :
-:                                : fail the test.                              :
-| Stop Current Compound if True  | Break the current compound action if the    |
-:                                : validation is true but continue test        :
-:                                : sequence. Note\: This validation does not   :
-:                                : fail the test.                              :
+| Fail Test If Validation False  | Stop and fail the test if the validation is  false.|
+| Fail Test If Validation True   | Stop an fail the test if the validation is true. |
+| Stop Current Compound if False | Break the current compound action if the validation is false but continue test sequence. Note\: This validation does not fail the test.      |
+| Stop Current Compound if True  | Break the current compound action if the validation is true but continue test sequence. Note\: This validation does not fail the test. |
 
 The following is an illustration of the mobile utilities logic being called as a
 single compound by an actual workflow.
