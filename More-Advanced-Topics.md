@@ -10,7 +10,7 @@ this, if app is not installed, install the app else do not install the app. Once
 the if-else in Uicd has run it can continue with test sequence. Below is a
 diagrams to help understand the if-else concept.
 
-![mobile_utilities_add](https://github.com/amaganito/android-uiconductor/blob/master/images/if_else.png)
+![if_else](https://github.com/amaganito/android-uiconductor/blob/master/images/if_else.png)
 
 **EXAMPLE**
 
