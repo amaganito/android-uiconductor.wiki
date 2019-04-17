@@ -1,4 +1,3 @@
-# Basic Actions
 
 ## Click/Swipe/Long Click Actions
 
