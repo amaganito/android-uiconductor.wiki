@@ -1,7 +1,3 @@
-# More Advanced Topic
-
-
-
 ## If-Else Logic In Uicd
 
 Certain test cases need certain aspects for the test to function correctly.
