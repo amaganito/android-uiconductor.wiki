@@ -1,6 +1,4 @@
-# UIConductor 101
 
-## Basic Concept
 ### Actions
 Action is the smallest element in a test workflow, currently UIConductor 
 supports the following action list:
