@@ -3,6 +3,7 @@
 Open camera take a picture and close. All the actions need to be done from the
 Front End, otherwise it won't get recorded.
 
+![cameraClick](https://github.com/amaganito/android-uiconductor/blob/master/images/cameraclick.png)
 
 ## Task 2: Basic workflow and validation
 
