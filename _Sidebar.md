@@ -1,1 +1,1 @@
-1. [Basic Actions] (Basic-Actions)
+1. (Basic Actions) [Basic-Actions]
