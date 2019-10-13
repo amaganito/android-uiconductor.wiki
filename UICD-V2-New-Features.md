@@ -15,21 +15,8 @@ Users can now set Global Variables locally in UICD.
 
 Just Click **Global Variable Settings** and add variables.
 
-Note: This is for local use only. When you setup the continuous run on MH/TF,
-you need set the variable in the BUILD file. See the following example:
-
 ![Global Variable Settings](https://github.com/amaganito/android-uiconductor/blob/master/images/global_variable.png)
 
-To pass Global Variables in Mobile Harness you can add this to your BUILD file.
-
-```python
-
-  params = {
-    . . .
-        "nuwa_global": "$$uicd_key1=value1, $$uicd_key2=value2",
-    . . .
-    },
-```
 
 ## Virtual Device
 
