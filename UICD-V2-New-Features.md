@@ -57,15 +57,3 @@ UI improvements and added two new buttons.
 
 *   Overview button
 *   Back button
-
-## Import Project
-
-Users now have the capability to import other user's projects.
-
-### Import Zip Project
-
-WARNING: This is still being worked on!
-
-### Export Project Zip
-
-WARNING: This is still being worked on!
