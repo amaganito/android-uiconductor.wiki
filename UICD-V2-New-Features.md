@@ -49,7 +49,7 @@ Speed up and slow down tests when playing workflow.
 
 Half Speed                                                                            | Full Speed
 :-----------------------------------------------------------------------------------: | :--------:
-![half speed](https://github.com/amaganito/android-uiconductor/blob/master/images/slow_speed.gif) | ![full speed](https://github.com/amaganito/android-uiconductor/blob/master/images/images/fast_speed.gif)
+![half speed](https://github.com/amaganito/android-uiconductor/blob/master/images/slow_speed.gif) | ![full speed](https://github.com/amaganito/android-uiconductor/blob/master/images/fast_speed.gif)
 
 ## Buttons
 
