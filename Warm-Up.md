@@ -1,11 +1,11 @@
-## Task 1: Warmup
+Warmup
 
 Open camera take a picture and close. All the actions need to be done from the
 Front End, otherwise it won't get recorded.
 
 ![cameraClick](https://github.com/amaganito/android-uiconductor/blob/master/images/cameraclick.png)
 
-## Task 2: Basic workflow and validation
+Basic workflow and validation
 
 *   If we want to check whether the camera is opened or not. What we should do
     is
@@ -24,7 +24,7 @@ release the ctrl/cmd key once selected.
 NOTE: Normally all the workflow should start at the home screen and end at home
 screen, to make sure the status of the device are the same.
 
-## Task 3: Advanced Validations
+Advanced Validations
 
 1.  Find and click an item in a large list.
 2.  Turn off WiFi button only it is turned on.
