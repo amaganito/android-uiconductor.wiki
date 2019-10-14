@@ -12,4 +12,4 @@
 
 [6. More Advanced Topics](More-Advanced-Topics)	
 
-[7. UICD V2 New Features](UICD-V2-New-Features)
+[7. UICD V2 New Features](UICD-V2-Features)
