@@ -20,7 +20,7 @@ to close the UICD FE window and the backend terminal that started UICD. This is
 to make sure that the UICD FE daemon server is terminated and UICD CLI can use
 its new daemon server without any conflicts.
 
-![ExportTestCase](https://github.com/amaganito/android-uiconductor/tree/master/images/ExportTestCase.png)
+![ExportTestCase](https://github.com/amaganito/android-uiconductor/blob/master/images/ExportTestCase.png)
 
 ## Run tests using UICD CLI
 
@@ -40,7 +40,7 @@ its new daemon server without any conflicts.
     tar xvzf ~/Downloads/uicd_cli.tar.gz -C ~/uicd-cli
     ```
 
-    ![TarFileStructure](https://github.com/amaganito/android-uiconductor/tree/master/imagesTarFileStructure.png)
+    ![TarFileStructure](https://github.com/amaganito/android-uiconductor/blob/master/images/imagesTarFileStructure.png)
 
 4.  Copy the exported json test files to folder ~/uicd-cli/uicd-testcases
 
