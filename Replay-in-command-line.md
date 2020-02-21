@@ -40,7 +40,7 @@ its new daemon server without any conflicts.
     tar xvzf ~/Downloads/uicd_cli.tar.gz -C ~/uicd-cli
     ```
 
-    ![TarFileStructure](https://github.com/amaganito/android-uiconductor/blob/master/images/imagesTarFileStructure.png)
+    ![TarFileStructure](https://github.com/amaganito/android-uiconductor/blob/master/images/TarFileStructure.png)
 
 4.  Copy the exported json test files to folder ~/uicd-cli/uicd-testcases
 
