@@ -19,7 +19,7 @@ NOTE: Once you are done exporting the test cases of your interest, you will need
 to close the UICD FE window and the backend terminal that started UICD. This is
 to make sure that the UICD FE daemon server is terminated and UICD CLI can use
 its new daemon server without any conflicts.
-![test]~/images/commandline12.png
+![test][~/images/commandline12.png]
 ![ExportTestCase](ExportTestCase.png)
 
 ## Run tests using UICD CLI
