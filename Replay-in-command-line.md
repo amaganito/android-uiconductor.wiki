@@ -20,13 +20,11 @@ to close the UICD FE window and the backend terminal that started UICD. This is
 to make sure that the UICD FE daemon server is terminated and UICD CLI can use
 its new daemon server without any conflicts.
 
-![ExportTestCase](/java/com/google/wireless/qa/uicd/g3doc/images/tutorial/ExportTestCase.png)
+![ExportTestCase](ExportTestCase.png)
 
 ## Run tests using UICD CLI
 
-1.  Download uicd_cli.tar.gz binary from x20.
-    https://x20.corp.google.com/teams/nuwa/release/uicd_cli.tar.gz
-
+1.  Download uicd_cli.tar.gz binary 
 2.  Create folder.
 
     ```shell
@@ -42,7 +40,7 @@ its new daemon server without any conflicts.
     tar xvzf ~/Downloads/uicd_cli.tar.gz -C ~/uicd-cli
     ```
 
-    ![TarFileStructure](/java/com/google/wireless/qa/uicd/g3doc/images/tutorial/TarFileStructure.png)
+    ![TarFileStructure](TarFileStructure.png)
 
 4.  Copy the exported json test files to folder ~/uicd-cli/uicd-testcases
 
